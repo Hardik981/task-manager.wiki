@@ -1,5 +1,4 @@
 # Design
-***
 
 ##  App Component
 It defines three routers
