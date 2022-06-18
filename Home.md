@@ -10,6 +10,6 @@ It defines three routers
 It takes the input from the user (by TakeUser Component) and adds it to the redux store
 
 ## Task Component
-Before Rendering, CheckTaskUrl Component check URL to the User-Name if ok then render it.
+Before Rendering, CheckTaskUrl Component check if URL has User-Name then render it.
 It's a function that returns a form that takes in a task name, status, and due date, and then adds
 that task to the user's task list and filter task's by SearchFilters Component.  
